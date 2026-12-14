@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Azza Salon (Khusus Wanita) — Hair, Glow &amp; Private Spa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 1. Navbar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path
+              d="M14.5 3.5C10.5 4.2 7.5 7.7 7.5 12C7.5 16.3 10.5 19.8 14.5 20.5C11.9 19.1 10.3 15.8 10.3 12C10.3 8.2 11.9 4.9 14.5 3.5Z"
+              fill="#FDE68A"
+            />
+            <path d="M16.5 7C14.8 9.2 14.8 14.8 16.5 17C18.5 14.8 18.5 9.2 16.5 7Z" fill="#DDD6FE" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Azza Salon</span>
+          <span class="brand-sub">Khusus Wanita</span>
+        </span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#hero">Beranda</a>
+        <a href="#keunggulan">Keunggulan</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#reservasi">Reservasi</a>
+        <a href="#jadwal-saya">Cek Jadwal</a>
+      </nav>
+
+      <a href="#reservasi" class="btn btn-primary btn-nav">Buat Janji</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Hero 2 Kolom -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">100% Khusus Wanita • Ruang Nyaman &amp; Ramah Hijab</span>
+          <h1>
+            Ruang Eksklusif untuk
+            <span class="hero-accent">Rambut, Wajah &amp; Relaksasi</span>
+          </h1>
+          <p class="hero-desc">
+            Azza Salon adalah destinasi kecantikan khusus wanita bernuansa midnight navy dan
+            royal purple. Dilayani 100% terapis wanita dengan bilik perawatan tertutup dan
+            produk ramah halal.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#reservasi" class="btn btn-primary">Buat Janji Temu</a>
+            <a href="#layanan" class="btn btn-secondary">Lihat Daftar Layanan</a>
+          </div>
+
+          <div class="trust-strip">
+            <div class="trust-item">
+              <span class="trust-dot">♀</span>
+              <span>100% Staf &amp; Terapis Wanita</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-dot">✦</span>
+              <span>Bilik Hijab Tertutup Tirai</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-dot">☾</span>
+              <span>Formula Halal &amp; Ramah Wudhu</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-dot">✿</span>
+              <span>Tersedia Musholla Nyaman</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <svg viewBox="0 0 640 700" fill="none" aria-label="Ilustrasi interior Azza Salon">
+              <defs>
+                <linearGradient id="bgGrad" x1="0" y1="0" x2="640" y2="700" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#0B132B"/>
+                  <stop offset="55%" stop-color="#172554"/>
+                  <stop offset="100%" stop-color="#3B0764"/>
+                </linearGradient>
+                <radialGradient id="auraGlow" cx="50%" cy="38%" r="45%">
+                  <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.48"/>
+                  <stop offset="60%" stop-color="#6D28D9" stop-opacity="0.18"/>
+                  <stop offset="100%" stop-color="#0B132B" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="archFrame" x1="160" y1="90" x2="480" y2="560" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#DDD6FE" stop-opacity="0.85"/>
+                  <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.5"/>
+                  <stop offset="100%" stop-color="#FDE68A" stop-opacity="0.65"/>
+                </linearGradient>
+                <linearGradient id="mirrorFill" x1="320" y1="110" x2="320" y2="540" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#1E1B4B"/>
+                  <stop offset="55%" stop-color="#312E81" stop-opacity="0.65"/>
+                  <stop offset="100%" stop-color="#4C1D95" stop-opacity="0.8"/>
+                </linearGradient>
+                <linearGradient id="chairVelvet" x1="220" y1="420" x2="420" y2="620" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#6D28D9"/>
+                  <stop offset="100%" stop-color="#1E3A8A"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="700" fill="url(#bgGrad)"/>
+              <circle cx="320" cy="270" r="280" fill="url(#auraGlow)"/>
+              <path d="M0 0 H155 C125 180 140 420 95 700 H0 V0 Z" fill="#0F172A" opacity="0.65"/>
+              <path d="M640 0 H485 C515 180 500 420 545 700 H640 V0 Z" fill="#0F172A" opacity="0.65"/>
+              <path d="M165 540 V265 C165 170 234 100 320 100 C406 100 475 170 475 265 V540 Z" fill="url(#mirrorFill)" stroke="url(#archFrame)" stroke-width="4"/>
+              <path d="M185 525 V270 C185 186 245 122 320 122 C395 122 455 186 455 270 V525" stroke="#DDD6FE" stroke-opacity="0.25" stroke-width="1.5"/>
+              <path d="M235 170 L390 420" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="42" stroke-linecap="round"/>
+              <path d="M320 390 C320 310 345 245 385 190" stroke="#C4B5FD" stroke-width="2.2" stroke-linecap="round" opacity="0.7"/>
+              <ellipse cx="352" cy="255" rx="14" ry="8" transform="rotate(-28 352 255)" fill="#A78BFA" opacity="0.55"/>
+              <ellipse cx="372" cy="222" rx="12" ry="7" transform="rotate(-15 372 222)" fill="#DDD6FE" opacity="0.65"/>
+              <ellipse cx="332" cy="295" rx="15" ry="8" transform="rotate(24 332 295)" fill="#8B5CF6" opacity="0.55"/>
+              <circle cx="390" cy="186" r="8" fill="#EDE9FE" opacity="0.8"/>
+              <rect x="120" y="510" width="400" height="22" rx="8" fill="#EDE9FE" opacity="0.92"/>
+              <rect x="172" y="454" width="32" height="56" rx="8" fill="#5B21B6" stroke="#DDD6FE" stroke-width="1.5"/>
+              <rect x="181" y="438" width="14" height="16" rx="3" fill="#FDE68A"/>
+              <rect x="216" y="472" width="26" height="38" rx="6" fill="#1E3A8A" stroke="#C4B5FD" stroke-width="1.5"/>
+              <ellipse cx="445" cy="488" rx="20" ry="22" fill="#DDD6FE" opacity="0.9"/>
+              <ellipse cx="445" cy="458" rx="5" ry="9" fill="#FDE68A" opacity="0.9"/>
+              <path d="M235 450 C235 405 268 380 320 380 C372 380 405 405 405 450 V555 H235 V450 Z" fill="url(#chairVelvet)" stroke="#C4B5FD" stroke-opacity="0.4" stroke-width="2"/>
+              <rect x="215" y="540" width="210" height="44" rx="18" fill="#172554" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="2"/>
+              <path d="M320 52 C308 52 299 61 299 73 C299 85 308 94 320 94 C313 90 309 82 309 73 C309 64 313 56 320 52 Z" fill="#FDE68A" opacity="0.88"/>
+              <circle cx="408" cy="155" r="3" fill="#FDE68A" opacity="0.75"/>
+            </svg>
+
+            <div class="hero-floating-card">
+              <div>
+                <strong>Ruang Privat Muslimah Buka Setiap Hari</strong>
+                <span>09:00 – 20:00 WIB • Petukangan Utara, Jakarta Selatan</span>
+              </div>
+              <span class="rating-chip">★ 4.97</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Keunggulan Azza Salon (3 Kartu) -->
+    <section class="section" id="keunggulan">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">Keunggulan Azza Salon</span>
+          <h2>Dirancang Khusus untuk Kenyamanan &amp; Privasi Wanita</h2>
+          <p>
+            Setiap detail—mulai dari tirai bilik privat hingga kuteks ramah wudhu—disiapkan agar
+            Anda rileks sepenuhnya.
+          </p>
+        </div>
+
+        <div class="sanctuary-grid">
+          <article class="sanctuary-card">
+            <div class="sanctuary-media">
+              <svg viewBox="0 0 600 360" fill="none">
+                <defs>
+                  <linearGradient id="suiteBg" x1="0" y1="0" x2="600" y2="360" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#070D1F"/>
+                    <stop offset="50%" stop-color="#172554"/>
+                    <stop offset="100%" stop-color="#4C1D95"/>
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="360" fill="url(#suiteBg)"/>
+                <path d="M135 340 V165 C135 90 209 38 300 38 C391 38 465 90 465 165 V340" fill="#111B3A" stroke="#DDD6FE" stroke-opacity="0.45" stroke-width="2.5"/>
+                <path d="M145 338 V168 C145 102 212 52 296 48 C246 125 236 225 242 338 H145 Z" fill="#3B0764" fill-opacity="0.72"/>
+                <path d="M455 338 V168 C455 102 388 52 304 48 C354 125 364 225 358 338 H455 Z" fill="#1E3A8A" fill-opacity="0.65"/>
+                <line x1="300" y1="38" x2="300" y2="96" stroke="#FDE68A" stroke-width="2" opacity="0.75"/>
+                <path d="M284 114 L300 96 L316 114 L311 136 H289 L284 114 Z" fill="#FDE68A" fill-opacity="0.85"/>
+                <rect x="200" y="250" width="200" height="52" rx="14" fill="#5B21B6" stroke="#DDD6FE" stroke-opacity="0.55" stroke-width="2"/>
+                <rect x="215" y="232" width="60" height="20" rx="9" fill="#EDE9FE" opacity="0.9"/>
+                <circle cx="300" cy="182" r="22" fill="#0B132B" stroke="#C4B5FD" stroke-width="2"/>
+                <path d="M304 170 C297 170 291 175 291 182 C291 189 297 194 304 194 C299 191 297 187 297 182 C297 177 299 173 304 170 Z" fill="#FDE68A"/>
+              </svg>
+            </div>
+            <div class="sanctuary-body">
+              <h3>100% Khusus Wanita</h3>
+              <p>
+                Seluruh tamu dan terapis adalah wanita, dilengkapi pintu masuk tertutup dan bilik
+                privat agar Anda bebas berhijab maupun melepas hijab dengan tenang.
+              </p>
+            </div>
+          </article>
+
+          <article class="sanctuary-card">
+            <div class="sanctuary-media">
+              <svg viewBox="0 0 600 360" fill="none">
+                <defs>
+                  <linearGradient id="hairBg" x1="0" y1="0" x2="600" y2="360" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#0B132B"/>
+                    <stop offset="55%" stop-color="#1E3A8A"/>
+                    <stop offset="100%" stop-color="#5B21B6"/>
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="360" fill="url(#hairBg)"/>
+                <path d="M-20 240 C120 165 240 285 390 205 C490 150 550 185 620 155" stroke="#A78BFA" stroke-opacity="0.35" stroke-width="26" stroke-linecap="round"/>
+                <path d="M210 190 H390 C390 250 350 288 300 288 C250 288 210 250 210 190 Z" fill="#111B3A" stroke="#DDD6FE" stroke-width="3"/>
+                <ellipse cx="300" cy="190" rx="90" ry="17" fill="#4C1D95" stroke="#DDD6FE" stroke-width="2"/>
+                <path d="M265 158 C252 132 280 112 265 82" stroke="#EDE9FE" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round"/>
+                <path d="M300 152 C315 124 288 102 304 70" stroke="#DDD6FE" stroke-opacity="0.65" stroke-width="3.2" stroke-linecap="round"/>
+                <path d="M336 158 C348 130 325 110 340 85" stroke="#EDE9FE" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round"/>
+                <path d="M135 268 L195 205" stroke="#C4B5FD" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="176" cy="226" r="6" fill="#A78BFA"/>
+                <circle cx="190" cy="211" r="6" fill="#DDD6FE"/>
+                <rect x="395" y="232" width="92" height="48" rx="20" fill="#172554" stroke="#A78BFA" stroke-width="2"/>
+              </svg>
+            </div>
+            <div class="sanctuary-body">
+              <h3>Ritual Botani &amp; Halal</h3>
+              <p>
+                Creambath ginseng-lavender dan perawatan kulit lembut dipadukan dengan kuteks halal
+                tembus air wudhu untuk ketenangan lahir dan batin.
+              </p>
+            </div>
+          </article>
+
+          <article class="sanctuary-card">
+            <div class="sanctuary-media">
+              <svg viewBox="0 0 600 360" fill="none">
+                <defs>
+                  <linearGradient id="facialBg" x1="0" y1="0" x2="600" y2="360" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#111B3A"/>
+                    <stop offset="50%" stop-color="#240A47"/>
+                    <stop offset="100%" stop-color="#1E3A8A"/>
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="360" fill="url(#facialBg)"/>
+                <ellipse cx="300" cy="260" rx="170" ry="38" fill="#0B132B" stroke="#A78BFA" stroke-opacity="0.5" stroke-width="2.5"/>
+                <rect x="210" y="130" width="74" height="118" rx="18" fill="#5B21B6" stroke="#DDD6FE" stroke-width="2.5"/>
+                <rect x="223" y="162" width="48" height="58" rx="8" fill="#EDE9FE" opacity="0.88"/>
+                <rect x="233" y="98" width="28" height="32" rx="6" fill="#172554" stroke="#DDD6FE" stroke-width="2"/>
+                <path d="M239 98 C239 78 255 78 255 98" fill="#FDE68A"/>
+                <path d="M325 236 C312 200 330 146 368 134 C394 126 414 148 404 174 C398 190 386 198 392 214 C398 230 378 250 350 250 C336 250 328 245 325 236 Z" fill="#8B5CF6" fill-opacity="0.82" stroke="#EDE9FE" stroke-width="2.5"/>
+                <circle cx="170" cy="120" r="4" fill="#FDE68A" opacity="0.85"/>
+                <circle cx="435" cy="115" r="5" fill="#DDD6FE" opacity="0.8"/>
+              </svg>
+            </div>
+            <div class="sanctuary-body">
+              <h3>Jadwal Real-Time Praktis</h3>
+              <p>
+                Gabungkan beberapa perawatan sekaligus, pilih terapis wanita favorit Anda, dan
+                kunci jadwal secara langsung ke sistem tanpa antre lama.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Menu Layanan -->
+    <section class="section" id="layanan" style="padding-top: 1rem;">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">Menu Perawatan</span>
+          <h2>Perawatan Lengkap Sesuai Kebutuhan</h2>
+          <p>Pilih satu atau beberapa layanan di bawah ini untuk merangkai sesi salon Anda.</p>
+        </div>
+
+        <div class="filter-pills" id="categoryFilters">
+          <button type="button" class="filter-pill active" data-cat="all">Semua</button>
+          <button type="button" class="filter-pill" data-cat="hair">Rambut &amp; Hijab</button>
+          <button type="button" class="filter-pill" data-cat="facial">Wajah &amp; Glow</button>
+          <button type="button" class="filter-pill" data-cat="spa">Body Spa &amp; Lulur</button>
+        </div>
+        <div class="services-grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- 5. Studio Reservasi -->
+    <section class="section section-soft" id="reservasi">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">Studio Reservasi</span>
+          <h2>Susun &amp; Konfirmasi Janji Temu</h2>
+          <p>Pilih terapis wanita favorit Anda, cek jam kosong real-time, lalu kunci jadwal Anda.</p>
+        </div>
+
+        <div class="booking-layout">
+          <div class="card sticky-card">
+            <h3>Layanan Terpilih</h3>
+            <p class="muted-text">Klik "+ Pilih" pada menu di atas untuk menambah atau mengurangi layanan.</p>
+            <div id="selectedList" class="selected-list">Belum ada layanan dipilih.</div>
+
+            <div class="summary-box">
+              <div class="summary-row">
+                <span>Estimasi Durasi</span>
+                <strong id="totalDuration">0 menit</strong>
+              </div>
+              <div class="summary-total">
+                <span>Total Biaya</span>
+                <strong id="totalPrice">Rp 0</strong>
+              </div>
+            </div>
+          </div>
+
+          <form class="card" id="bookingForm">
+            <h3>Detail Janji Temu</h3>
+
+            <div class="form-row-2">
+              <div class="field-group">
+                <label for="stylistSelect">Pilih Terapis Wanita</label>
+                <select id="stylistSelect">
+                  <option value="Kak Azza">Kak Azza — Master Hair Stylist</option>
+                  <option value="Mba Nadia">Mba Nadia — Spesialis Hair Spa</option>
+                  <option value="Mba Rania">Mba Rania — Ahli Facial &amp; MUA</option>
+                  <option value="Mba Tari">Mba Tari — Terapis Body Spa</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="bookingDate">Tanggal Kedatangan</label>
+                <input type="date" id="bookingDate" required />
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label>Pilih Jam Tersedia</label>
+              <div class="slots-grid" id="timeSlotsGrid"></div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field-group">
+                <label for="clientName">Nama Lengkap</label>
+                <input type="text" id="clientName" placeholder="Contoh: Siti Aisyah" required />
+              </div>
+
+              <div class="field-group">
+                <label for="clientPhone">Nomor WhatsApp</label>
+                <input type="tel" id="clientPhone" placeholder="0812-xxxx-xxxx" required />
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="margin-top: 0.5rem;">
+              Konfirmasi Reservasi
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Cek Status Booking + Info Salon -->
+    <section class="section" id="jadwal-saya">
+      <div class="container lookup-layout">
+        <div class="card">
+          <span class="section-tag">Lacak Jadwal</span>
+          <h2 style="margin-bottom: 0.5rem;">Cek Reservasi Saya</h2>
+          <p class="muted-text" style="margin-bottom: 1rem;">
+            Masukkan <strong>Kode Booking</strong> Anda (contoh: <code>AZ-1234</code>) untuk melihat detail atau membatalkan jadwal Anda.
+          </p>
+          <div class="lookup-form">
+            <input type="text" id="searchBookingCode" placeholder="Masukkan kode booking..." />
+            <button type="button" class="btn btn-primary" id="checkBookingBtn">Cek Jadwal</button>
+          </div>
+          <div id="myBookingsList" style="margin-top: 1rem;"></div>
+        </div>
+
+        <div class="info-card-navy">
+          <span class="brand-badge">100% Khusus Wanita</span>
+          <h3>Nyaman, Tertutup &amp; Ramah Hijab</h3>
+          <ul class="salon-perks">
+            <li>✦ Seluruh staf &amp; tamu 100% wanita</li>
+            <li>✦ Tersedia bilik perawatan privat tertutup tirai</li>
+            <li>✦ Produk halal &amp; kuteks ramah wudhu</li>
+            <li>✦ Buka setiap hari: 09:00 – 20:00 WIB</li>
+            <li>✦ Alamat: Jl. Mesjid Darul Falah No.1A, RT.3/RW.2, Petukangan Utara, Kec. Pesanggrahan, Jakarta Selatan 12260</li>
+            <li>
+              ✦ WhatsApp:
+              <a
+                href="https://wa.me/6281517021801"
+                target="_blank"
+                rel="noopener noreferrer"
+                style="color: #fde68a; font-weight: 600; text-decoration: underline;"
+              >
+                0815-1702-1801
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>
+        <strong>Azza Salon (Khusus Wanita)</strong> • Jl. Mesjid Darul Falah No.1A, RT.3/RW.2,
+        Petukangan Utara, Kec. Pesanggrahan, Kota Jakarta Selatan, DKI Jakarta 12260
+      </span>
+      <span>WhatsApp: 0815-1702-1801 • © 2026 Azza Salon</span>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

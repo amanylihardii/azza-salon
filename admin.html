@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin — Azza Salon (Khusus Wanita)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-name">Azza Salon</span>
+        <span class="brand-badge">Panel Admin</span>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">Lihat Halaman Pelanggan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <!-- Kotak Login Admin -->
+      <div class="card" id="loginCard" style="max-width: 420px; margin: 2rem auto;">
+        <h2>Login Resepsionis</h2>
+        <p style="color: #64748b; margin-top: 0;">
+          Masukkan PIN Admin untuk melihat seluruh jadwal reservasi tamu.
+        </p>
+        <form id="adminLoginForm" style="display: flex; flex-direction: column; gap: 0.75rem;">
+          <input
+            type="password"
+            id="adminPinInput"
+            placeholder="Masukkan PIN (contoh: azza123)"
+            required
+            style="padding: 0.7rem; border-radius: 10px; border: 1px solid #cbd5e1;"
+          />
+          <button type="submit" class="btn btn-primary">Masuk Dashboard Admin</button>
+        </form>
+      </div>
+
+      <!-- Dashboard Admin (muncul setelah login) -->
+      <div id="adminDashboard" style="display: none;">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem;">
+          <h2 style="margin: 0;">Daftar Reservasi Masuk</h2>
+          <button type="button" class="btn btn-outline" id="logoutBtn">Keluar Admin</button>
+        </div>
+
+        <div class="services-grid" id="adminSummary" style="margin-bottom: 1.5rem;"></div>
+        <div id="adminBookingsList"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

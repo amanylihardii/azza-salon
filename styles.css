@@ -1,0 +1,709 @@
+/* 1. Palet Warna Utama: Navy Blue & Purple */
+:root {
+  --navy-950: #070d1f;
+  --navy-900: #0b132b;
+  --navy-800: #172554;
+  --purple-900: #3b0764;
+  --purple-700: #6d28d9;
+  --purple-600: #7c3aed;
+  --purple-400: #a78bfa;
+  --purple-200: #ddd6fe;
+  --purple-100: #ede9fe;
+  --purple-50: #f5f3ff;
+
+  --surface-bg: #f7f6fc;
+  --ink-900: #0f172a;
+  --ink-500: #64748b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: var(--surface-bg);
+  color: var(--ink-900);
+  line-height: 1.6;
+}
+
+.container {
+  width: min(1160px, calc(100% - 2.5rem));
+  margin-inline: auto;
+}
+
+/* 2. Navbar Navy Gelap Glassmorphic */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(11, 19, 43, 0.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(167, 139, 250, 0.2);
+  color: #ffffff;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 74px;
+  gap: 1rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.brand-mark {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #1e3a8a, var(--purple-600));
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(221, 214, 254, 0.3);
+  box-shadow: 0 6px 16px rgba(124, 58, 237, 0.35);
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.brand-name {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+}
+
+.brand-sub {
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--purple-200);
+  font-weight: 700;
+}
+
+.brand-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  background: linear-gradient(135deg, var(--purple-700), var(--navy-800));
+  border: 1px solid rgba(221, 214, 254, 0.35);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  color: var(--purple-100);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.nav-links a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 500;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.nav-links a:hover {
+  background: rgba(139, 92, 246, 0.22);
+  color: #ffffff;
+}
+
+.btn-nav {
+  padding: 0.52rem 1.1rem;
+  font-size: 0.84rem;
+}
+
+/* 3. Hero 2 Kolom */
+.hero {
+  background:
+    radial-gradient(circle at 15% 20%, rgba(124, 58, 237, 0.34), transparent 45%),
+    radial-gradient(circle at 85% 75%, rgba(30, 58, 138, 0.52), transparent 50%),
+    linear-gradient(135deg, var(--navy-950) 0%, var(--navy-800) 55%, var(--purple-900) 100%);
+  color: #ffffff;
+  padding: 4.25rem 0 4rem;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 2.75rem;
+  align-items: center;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--purple-200);
+  background: rgba(124, 58, 237, 0.22);
+  border: 1px solid rgba(221, 214, 254, 0.35);
+  padding: 0.38rem 0.95rem;
+  border-radius: 999px;
+  margin-bottom: 1.15rem;
+}
+
+.hero h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(2.4rem, 4.4vw, 3.8rem);
+  line-height: 1.08;
+  margin: 0 0 1.1rem;
+}
+
+.hero-accent {
+  display: block;
+  background: linear-gradient(120deg, #ede9fe, #a78bfa, #c4b5fd);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-desc {
+  max-width: 52ch;
+  color: rgba(237, 233, 254, 0.86);
+  margin: 0 0 1.85rem;
+  font-size: 1rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-bottom: 2rem;
+}
+
+.trust-strip {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid rgba(167, 139, 250, 0.22);
+}
+
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.86rem;
+  color: rgba(237, 233, 254, 0.92);
+}
+
+.trust-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: rgba(139, 92, 246, 0.28);
+  border: 1px solid rgba(196, 181, 253, 0.45);
+  display: grid;
+  place-items: center;
+  font-size: 0.75rem;
+  flex-shrink: 0;
+}
+
+.hero-frame {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid rgba(221, 214, 254, 0.28);
+  box-shadow: 0 26px 56px rgba(7, 13, 31, 0.65);
+  aspect-ratio: 4 / 4.3;
+  background: var(--navy-900);
+}
+
+.hero-frame svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.hero-floating-card {
+  position: absolute;
+  bottom: 1.15rem;
+  left: 1.15rem;
+  right: 1.15rem;
+  background: rgba(11, 19, 43, 0.86);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(167, 139, 250, 0.35);
+  border-radius: 14px;
+  padding: 0.9rem 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.hero-floating-card strong {
+  display: block;
+  font-size: 0.92rem;
+  color: #ffffff;
+}
+
+.hero-floating-card span {
+  font-size: 0.78rem;
+  color: var(--purple-200);
+}
+
+.rating-chip {
+  background: linear-gradient(135deg, var(--purple-600), #1e3a8a);
+  color: #ffffff;
+  padding: 0.4rem 0.78rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+
+/* 4. Tombol */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 1.45rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--purple-600), var(--purple-700));
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(109, 40, 217, 0.32);
+}
+
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  border: 1px solid rgba(221, 214, 254, 0.35);
+}
+
+.btn-outline {
+  background: #ffffff;
+  color: var(--navy-800);
+  border: 1px solid rgba(109, 40, 217, 0.3);
+}
+
+/* 5. Section Headings & 3 Kartu Keunggulan */
+.section {
+  padding: 4rem 0;
+  scroll-margin-top: 78px;
+}
+
+.section h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.9rem, 3vw, 2.5rem);
+  line-height: 1.15;
+  color: var(--navy-900);
+  margin: 0;
+}
+
+.section-heading {
+  margin-bottom: 1.85rem;
+}
+
+.section-heading p,
+.muted-text {
+  color: var(--ink-500);
+  margin: 0.4rem 0 0;
+  font-size: 0.95rem;
+  max-width: 56ch;
+}
+
+.section-tag {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--purple-700);
+  margin-bottom: 0.35rem;
+}
+
+.sanctuary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.4rem;
+}
+
+.sanctuary-card {
+  background: #ffffff;
+  border: 1px solid rgba(23, 37, 84, 0.1);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(11, 19, 43, 0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+.sanctuary-media {
+  height: 195px;
+  background: var(--navy-900);
+  overflow: hidden;
+}
+
+.sanctuary-media svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.sanctuary-body {
+  padding: 1.35rem;
+}
+
+.sanctuary-body h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1.1rem;
+  color: var(--navy-900);
+}
+
+.sanctuary-body p {
+  margin: 0;
+  font-size: 0.89rem;
+  color: #475569;
+}
+
+/* 6. Filter & Menu Layanan (Rata Bawah Sejajar) */
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.filter-pill {
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(109, 40, 217, 0.28);
+  background: #ffffff;
+  color: var(--navy-800);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter-pill.active {
+  background: linear-gradient(135deg, var(--navy-800), var(--purple-700));
+  color: #ffffff;
+  border-color: transparent;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.service-card,
+.card {
+  background: #ffffff;
+  border: 1px solid rgba(23, 37, 84, 0.12);
+  border-radius: 16px;
+  padding: 1.35rem;
+  box-shadow: 0 6px 20px rgba(11, 19, 43, 0.05);
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.service-card p {
+  padding-bottom: 0.65rem;
+}
+
+.service-card.selected {
+  border: 2px solid var(--purple-600);
+  background: var(--purple-50);
+}
+
+.service-card h3 {
+  margin: 0.25rem 0;
+  color: var(--navy-900);
+}
+
+.service-meta {
+  font-size: 0.8rem;
+  color: var(--purple-700);
+  font-weight: 700;
+}
+
+.service-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: 0.85rem;
+  border-top: 1px solid rgba(23, 37, 84, 0.08);
+}
+
+/* 7. Reservasi, Summary Box & Cek Jadwal */
+.section-soft {
+  background: linear-gradient(180deg, #f3f1fb 0%, #f7f6fc 100%);
+  border-top: 1px solid rgba(109, 40, 217, 0.08);
+  border-bottom: 1px solid rgba(109, 40, 217, 0.08);
+}
+
+.booking-layout {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.sticky-card {
+  position: sticky;
+  top: 90px;
+}
+
+.selected-list {
+  margin: 1rem 0 1.25rem;
+  font-size: 0.92rem;
+}
+
+.summary-box {
+  background: linear-gradient(135deg, var(--navy-900), var(--purple-900));
+  color: #ffffff;
+  border-radius: 14px;
+  padding: 1.1rem 1.25rem;
+}
+
+.summary-row,
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.summary-row {
+  font-size: 0.88rem;
+  color: var(--purple-100);
+  margin-bottom: 0.5rem;
+}
+
+.summary-total {
+  padding-top: 0.65rem;
+  border-top: 1px solid rgba(221, 214, 254, 0.25);
+  font-size: 1.08rem;
+}
+
+.card h3 {
+  margin-top: 0;
+  color: var(--navy-900);
+}
+
+form.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+form.card label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--navy-800);
+}
+
+form.card input,
+form.card select {
+  padding: 0.65rem 0.85rem;
+  border-radius: 10px;
+  border: 1px solid rgba(109, 40, 217, 0.3);
+  font-family: inherit;
+  font-size: 0.92rem;
+}
+
+.form-row-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.slots-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.slot-btn {
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: 1px solid rgba(109, 40, 217, 0.3);
+  background: #ffffff;
+  color: var(--navy-900);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.slot-btn.active {
+  background: linear-gradient(135deg, var(--navy-800), var(--purple-700));
+  color: #ffffff;
+  border-color: transparent;
+}
+
+.slot-btn:disabled {
+  background: #e2e8f0;
+  color: var(--ink-500);
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+
+.lookup-layout {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.lookup-form {
+  display: flex;
+  gap: 0.65rem;
+}
+
+.lookup-form input {
+  flex: 1;
+  padding: 0.7rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid rgba(109, 40, 217, 0.3);
+  font-family: inherit;
+}
+
+.info-card-navy {
+  background: linear-gradient(145deg, var(--navy-950), var(--navy-800) 55%, var(--purple-900));
+  color: #ffffff;
+  border-radius: 16px;
+  padding: 1.65rem;
+  box-shadow: 0 12px 30px rgba(11, 19, 43, 0.16);
+}
+
+.info-card-navy h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.7rem;
+  margin: 0.75rem 0;
+  color: #ffffff;
+}
+
+.salon-perks {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  font-size: 0.9rem;
+  color: var(--purple-100);
+}
+
+/* 8. Baris Daftar Reservasi (Untuk Cek Jadwal & Admin) */
+.booking-item {
+  background: #ffffff;
+  border-left: 4px solid var(--purple-600);
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 0.85rem;
+  box-shadow: 0 4px 14px rgba(11, 19, 43, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.booking-item > div:first-child {
+  flex: 1;
+  min-width: 0;
+}
+
+.booking-item > div:last-child {
+  flex-shrink: 0;
+}
+
+/* 9. Footer */
+.site-footer {
+  background: var(--navy-950);
+  color: rgba(226, 232, 240, 0.85);
+  border-top: 1px solid rgba(167, 139, 250, 0.2);
+  padding: 1.5rem 0;
+  font-size: 0.85rem;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* Responsif */
+@media (max-width: 960px) {
+  .hero-grid,
+  .booking-layout,
+  .lookup-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sanctuary-grid,
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sticky-card {
+    position: static;
+  }
+}
+
+@media (max-width: 680px) {
+  .nav-links {
+    display: none;
+  }
+
+  .sanctuary-grid,
+  .services-grid,
+  .form-row-2,
+  .trust-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .lookup-form,
+  .booking-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .slots-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
